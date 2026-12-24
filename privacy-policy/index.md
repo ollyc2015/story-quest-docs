@@ -5,7 +5,7 @@ permalink: /privacy-policy/
 
 # Ben’s Story Quest Privacy Policy
 
-_Last updated: 5 December 2026_
+_Last updated: 24 December 2026_
 
 Ben’s Story Quest is a learning adventure game for children, covering maths, spelling,
 phonics, writing, reading and coding. We built it so that children can play
@@ -13,9 +13,9 @@ without sharing anything about themselves. This policy explains what the app sto
 it sends over the internet, and why.
 
 **In short:** Ben’s Story Quest has no accounts, no adverts, no analytics, no tracking and no
-in-app purchases. Everything about your child's play stays on your device. Every way out
+subscriptions. Everything about your child's play stays on your device. Every way out
 of the app is behind a grown-ups-only check. Voice practice listens on the device only and
-never keeps or sends recordings.
+never keeps or sends recordings (and stays off in web browsers).
 
 ## What stays on your device
 
@@ -30,7 +30,8 @@ The app stores these things on the device only. We never receive them.
 - **Downloaded story videos**, so they play without the internet.
 
 Deleting the app removes all of this. In the Parent Zone you can also delete a player,
-reset progress, or clear downloaded videos at any time.
+reset progress, or clear downloaded videos at any time. In the web version, progress is
+saved in that browser's own storage.
 
 ### Backup codes
 
@@ -50,6 +51,17 @@ requests do not include names, progress or any identifier we create.
 | Crash reporting (Sentry), if enabled in this version | Fixing bugs               | The error message, where in the app it happened, the app version and the operating system. **No** names, progress, device identifiers or install identifiers. We have set Sentry not to store IP addresses. |
 
 We do not sell, share or use any information for advertising or profiling.
+
+## Optional support tips
+
+The game is free to play with no content locked behind a paywall. Grown-ups can optionally
+leave a one-off tip in Settings after passing the parent check:
+
+- On **iPhone, iPad and Android**, tips are processed by the Apple App Store or Google Play.
+- On the **web version**, the button opens Buy Me a Coffee in your browser, which handles
+  payment on its own website.
+
+We do not receive or store your payment details.
 
 ## Feedback emails
 
@@ -105,4 +117,4 @@ top before the change reaches the app.
 
 Oliver Curtis
 
-Email: renveroapp@gmail.com
+Email: bensstoryquest@gmail.com

@@ -3,7 +3,7 @@ description: "Maths, spelling, phonics, writing, reading and coding adventures f
 url: "https://ollyc2015.github.io"
 baseurl: "/story-quest-docs"
 play_url: "https://bens-story-quest.pages.dev/HomeScreen"
-support_email: "renveroapp@gmail.com"
+support_email: "bensstoryquest@gmail.com"
 coffee_url: "https://buymeacoffee.com/bensstoryquest"
 defaults:
   - scope:

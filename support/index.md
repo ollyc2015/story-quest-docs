@@ -6,7 +6,7 @@ permalink: /support/
 # Ben’s Story Quest Support
 
 Need help, found a problem or have an idea? Email
-[renveroapp@gmail.com](mailto:renveroapp@gmail.com). Grown-ups can also use the
+[bensstoryquest@gmail.com](mailto:bensstoryquest@gmail.com). Grown-ups can also use the
 **Feedback** button in Settings, after the parent check.
 
 You can also [play Ben’s Story Quest in your browser](https://bens-story-quest.pages.dev/HomeScreen).
