@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }} · Maths, Reading &amp; Coding Adventures for Ages 5–12</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta name="theme-color" content="#060916">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.title }} · Maths, Reading &amp; Coding Adventures">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/">
+  <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ site.title }}">
+  <meta name="twitter:description" content="{{ site.description }}">
+  <meta name="twitter:image" content="{{ site.url }}{{ site.baseurl }}/assets/images/og-image.jpg">
+
+  <link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script>document.documentElement.classList.add('js-enabled');</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/images/app-icon.png' | relative_url }}" width="42" height="42" alt="Ben’s Story Quest icon">
+        <span>{{ site.title }}</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#realms">Realms</a>
+        <a href="#features">Features</a>
+        <a href="#gallery">Artwork</a>
+        <a href="#parents">For Parents</a>
+        <a href="{{ '/support/' | relative_url }}">Support</a>
+        <a class="btn btn-primary btn-sm" href="{{ site.play_url }}">Play in Browser</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="{{ '/' | relative_url }}">
+            <img src="{{ '/assets/images/app-icon.png' | relative_url }}" width="38" height="38" alt="Ben’s Story Quest icon">
+            <span>{{ site.title }}</span>
+          </a>
+          <p>
+            A comic-style learning adventure for children aged 5 to 12 — built around the UK
+            curriculum, forgiving for beginners, and packed with real challenge for growing minds.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="{{ site.play_url }}">Play in Browser (Web)</a></li>
+            <li><a href="#realms">Subjects &amp; Realms</a></li>
+            <li><a href="#features">How It Works</a></li>
+            <li><a href="#gallery">Story &amp; Realm Art</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Grown-Ups</h3>
+          <ul>
+            <li><a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a></li>
+            <li><a href="{{ '/support/' | relative_url }}">Support &amp; FAQ</a></li>
+            <li><a href="mailto:{{ site.support_email }}">Email: {{ site.support_email }}</a></li>
+            <li><a href="{{ site.coffee_url }}">Support the Game</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© {{ site.time | date: '%Y' }} Oliver Curtis · All rights reserved.</span>
+        <span>
+          Phonics recordings by
+          <a href="https://phonicademy.com/">Phonicademy</a>
+          under its
+          <a href="https://phonicademy.com/audio-license">Phonics Audio License</a>.
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-frame">
+      <img id="lightbox-img" src="" alt="">
+      <div class="lightbox-bar">
+        <div class="lightbox-text">
+          <strong id="lightbox-title"></strong>
+          <span id="lightbox-desc"></span>
+        </div>
+        <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close image preview">×</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const toggle = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('primary-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          const open = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
+        nav.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            nav.classList.remove('is-open');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const items = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window && items.length) {
+        const io = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        items.forEach(function (el) { io.observe(el); });
+      } else {
+        items.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbTitle = document.getElementById('lightbox-title');
+      const lbDesc = document.getElementById('lightbox-desc');
+      const lbClose = document.getElementById('lightbox-close');
+
+      function closeLightbox() {
+        if (!lightbox) return;
+        lightbox.hidden = true;
+        lbImg.src = '';
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.gallery-item').forEach(function (card) {
+        card.addEventListener('click', function () {
+          lbImg.src = card.dataset.full || '';
+          lbImg.alt = card.dataset.title || '';
+          lbTitle.textContent = card.dataset.title || '';
+          lbDesc.textContent = card.dataset.desc || '';
+          lightbox.hidden = false;
+          document.body.style.overflow = 'hidden';
+          lbClose.focus();
+        });
+      });
+
+      if (lbClose) lbClose.addEventListener('click', closeLightbox);
+      if (lightbox) {
+        lightbox.addEventListener('click', function (e) {
+          if (e.target === lightbox) closeLightbox();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lightbox && !lightbox.hidden) closeLightbox();
+      });
+    })();
+  </script>
+</body>
+</html>

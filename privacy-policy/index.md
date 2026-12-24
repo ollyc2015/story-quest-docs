@@ -3,16 +3,16 @@ title: Privacy Policy
 permalink: /privacy-policy/
 ---
 
-# Story Quest Privacy Policy
+# Ben’s Story Quest Privacy Policy
 
 _Last updated: 5 December 2026_
 
-Story Quest is a learning adventure game for children, covering maths, spelling, phonics,
-writing and reading. We built it so that children can play
+Ben’s Story Quest is a learning adventure game for children, covering maths, spelling,
+phonics, writing, reading and coding. We built it so that children can play
 without sharing anything about themselves. This policy explains what the app stores, what
 it sends over the internet, and why.
 
-**In short:** Story Quest has no accounts, no adverts, no analytics, no tracking and no
+**In short:** Ben’s Story Quest has no accounts, no adverts, no analytics, no tracking and no
 in-app purchases. Everything about your child's play stays on your device. Every way out
 of the app is behind a grown-ups-only check. Voice practice listens on the device only and
 never keeps or sends recordings.
@@ -57,11 +57,11 @@ Settings has a **Feedback** button for grown-ups. After the parent check, it ope
 own email app with a message addressed to us. The draft includes the app version and the
 type of device (for example "iOS 18.1") to help us fix problems; you can delete these
 before sending. Nothing is sent unless you choose to send the email. We use feedback emails only
-to reply and to improve Story Quest, and we delete them when they are no longer needed.
+to reply and to improve Ben’s Story Quest, and we delete them when they are no longer needed.
 
 ## Speech and sound
 
-Story Quest reads questions aloud using recorded narration or your device's built-in
+Ben’s Story Quest reads questions aloud using recorded narration or your device's built-in
 text-to-speech.
 
 Some phonics and reading activities let a child say a word or read a page aloud. This is
@@ -77,7 +77,7 @@ always optional, and starts only when the child taps the microphone button:
 
 ## Children's privacy
 
-Story Quest is designed for children and follows the principles of the UK Age Appropriate
+Ben’s Story Quest is designed for children and follows the principles of the UK Age Appropriate
 Design Code (Children's Code), UK GDPR and the US Children's Online Privacy Protection
 Act (COPPA):
 
