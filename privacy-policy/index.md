@@ -5,7 +5,7 @@ permalink: /privacy-policy/
 
 # Ben’s Story Quest Privacy Policy
 
-_Last updated: 24 December 2026_
+_Last updated: 28 December 2026_
 
 Ben’s Story Quest is a learning adventure game for children, covering maths, spelling,
 phonics, writing, reading and coding. We built it so that children can play
@@ -13,7 +13,8 @@ without sharing anything about themselves. This policy explains what the app sto
 it sends over the internet, and why.
 
 **In short:** Ben’s Story Quest has no accounts, no adverts, no analytics, no tracking and no
-subscriptions. Everything about your child's play stays on your device. Every way out
+subscriptions. Everything about your child's play stays on your device. Anonymous crash
+reports, with no names, ages, answers or progress, help us fix bugs. Every way out
 of the app is behind a grown-ups-only check. Voice practice listens on the device only and
 never keeps or sends recordings (and stays off in web browsers).
 
@@ -37,18 +38,21 @@ saved in that browser's own storage.
 
 The Parent Zone can create a backup code containing the current player's progress
 (including their player name). The code is only shared if you choose to save or send it
-using your device's share menu. We do not receive it.
+using your device's share menu, or copy it. In the web version you can also download it
+as a file, which is saved by your browser like any other download. We do not receive it.
 
 ## What the app sends over the internet
 
 The app needs the internet to download story videos, artwork, music and app updates. These
-requests do not include names, progress or any identifier we create.
+requests never include names, ages, answers or progress. The only identifier sent is the
+random update ID described below, which is created by Expo's update software and used only
+to deliver updates.
 
-| Service                                              | Why                       | What it receives                                                                                                                                                                                            |
-| ---------------------------------------------------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Our media server (hosted on Cloudflare)              | Story videos and pictures | A request for a file. Like every website, the host processes the device's IP address to deliver it.                                                                                                         |
-| Expo (EAS Update)                                    | Checking for app updates  | The app version and platform.                                                                                                                                                                               |
-| Crash reporting (Sentry), if enabled in this version | Fixing bugs               | The error message, where in the app it happened, the app version and the operating system. **No** names, progress, device identifiers or install identifiers. We have set Sentry not to store IP addresses. |
+| Service                                 | Why                                                                  | What it receives                                                                                                                                                                                                                                                                                                                                                 |
+| --------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Our media server (hosted on Cloudflare) | Story videos, pictures and narration                                 | A request for a file. Like every website, the host processes the device's IP address to deliver it. We do not keep request logs.                                                                                                                                                                                                                                 |
+| Expo (EAS Update)                       | Checking for and downloading app updates on iPhone, iPad and Android | The app version, platform and update channel, and a random ID that Expo's update software creates on the device. The ID is used only to deliver updates. It is not the device's advertising or vendor identifier, and it is not linked to your child or to anything they do in the app.                                                                          |
+| Crash reporting (Sentry)                | Fixing bugs                                                          | Only when something goes wrong: the error message, where in the app it happened, the app version and the operating system version. **No** names, ages, answers, progress, device identifiers or install identifiers, and no screenshots or session recordings. We have set Sentry not to store IP addresses. Reports are stored in Sentry's EU region (Germany). |
 
 We do not sell, share or use any information for advertising or profiling.
 
